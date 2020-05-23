@@ -1,2 +1,2 @@
-![Scheme](https://drive.google.com/file/d/1g7S62o-TMQklQpIuyR6WnrAHZZFyrFio/view?usp=sharing)
+![Scheme](https://photos.app.goo.gl/4NEbgYzX6TUJciSc9)
 Welcome to the ValentineBox wiki!
